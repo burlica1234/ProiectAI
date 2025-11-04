@@ -1,0 +1,451 @@
+[
+  {
+    "timestamp": "2025-11-03T19:42:59.553855Z",
+    "question_id": "hanoi",
+    "question": "Pentru problema Tower of Hanoi, care este strategia de rezolvare recomandată?",
+    "user_answer": "BACKTRACKING",
+    "correct_answers": [
+      "recursion",
+      "recursive solution",
+      "divide and conquer",
+      "recursive algorithm"
+    ],
+    "score": 38
+  },
+  {
+    "timestamp": "2025-11-03T19:43:07.792128Z",
+    "question_id": "hanoi",
+    "question": "Pentru problema Tower of Hanoi, care este strategia de rezolvare recomandată?",
+    "user_answer": "recursion",
+    "correct_answers": [
+      "recursion",
+      "recursive solution",
+      "divide and conquer",
+      "recursive algorithm"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T19:43:10.148317Z",
+    "question_id": "hanoi",
+    "question": "Pentru problema Tower of Hanoi, care este strategia de rezolvare recomandată?",
+    "user_answer": "recursion2",
+    "correct_answers": [
+      "recursion",
+      "recursive solution",
+      "divide and conquer",
+      "recursive algorithm"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T19:43:12.123293Z",
+    "question_id": "hanoi",
+    "question": "Pentru problema Tower of Hanoi, care este strategia de rezolvare recomandată?",
+    "user_answer": "recursion2312321",
+    "correct_answers": [
+      "recursion",
+      "recursive solution",
+      "divide and conquer",
+      "recursive algorithm"
+    ],
+    "score": 77
+  },
+  {
+    "timestamp": "2025-11-03T19:46:21.296465Z",
+    "question_id": "knights-tour",
+    "question": "Pentru problema Knight's Tour pe o tabla NxN, ce strategie este frecvent folosită?",
+    "user_answer": "pula",
+    "correct_answers": [
+      "backtracking",
+      "warnsdorff's heuristic",
+      "heuristic (Warnsdorff)",
+      "backtracking with heuristics"
+    ],
+    "score": 15
+  },
+  {
+    "timestamp": "2025-11-03T19:46:32.209066Z",
+    "question_id": "knights-tour",
+    "question": "Pentru problema Knight's Tour pe o tabla NxN, ce strategie este frecvent folosită?",
+    "user_answer": "z",
+    "correct_answers": [
+      "backtracking",
+      "warnsdorff's heuristic",
+      "heuristic (Warnsdorff)",
+      "backtracking with heuristics"
+    ],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-11-03T19:46:33.991471Z",
+    "question_id": "knights-tour",
+    "question": "Pentru problema Knight's Tour pe o tabla NxN, ce strategie este frecvent folosită?",
+    "user_answer": "zz",
+    "correct_answers": [
+      "backtracking",
+      "warnsdorff's heuristic",
+      "heuristic (Warnsdorff)",
+      "backtracking with heuristics"
+    ],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-11-03T19:46:35.897549Z",
+    "question_id": "knights-tour",
+    "question": "Pentru problema Knight's Tour pe o tabla NxN, ce strategie este frecvent folosită?",
+    "user_answer": "zz2132",
+    "correct_answers": [
+      "backtracking",
+      "warnsdorff's heuristic",
+      "heuristic (Warnsdorff)",
+      "backtracking with heuristics"
+    ],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-11-03T19:47:42.882129Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "hill climbing",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking",
+      "greedy heuristics (approximate)"
+    ],
+    "score": 32
+  },
+  {
+    "timestamp": "2025-11-03T19:48:00.977044Z",
+    "question_id": "hanoi",
+    "question": "Pentru problema Tower of Hanoi, care este strategia de rezolvare recomandată?",
+    "user_answer": "backtracking",
+    "correct_answers": [
+      "recursion",
+      "recursive solution",
+      "divide and conquer",
+      "recursive algorithm"
+    ],
+    "score": 38
+  },
+  {
+    "timestamp": "2025-11-03T20:18:42.056713Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "recursion",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 38
+  },
+  {
+    "timestamp": "2025-11-03T20:18:49.685721Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "back",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 50
+  },
+  {
+    "timestamp": "2025-11-03T20:18:55.432767Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "putem folosi backtracking",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T20:19:06.384828Z",
+    "question_id": "n-queens",
+    "question": "Pentru problema n-Queens (plasarea a n regine astfel încât să nu se atace), care strategie este cea mai potrivită?",
+    "user_answer": "recursive",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with constraint propagation",
+      "hill climbing with random restart",
+      "algoritmul backtracking"
+    ],
+    "score": 28
+  },
+  {
+    "timestamp": "2025-11-03T20:20:24.281026Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "recursive",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-11-03T20:20:28.200595Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "backtrackig",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 95
+  },
+  {
+    "timestamp": "2025-11-03T20:20:34.068932Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "backktrackinssd",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 81
+  },
+  {
+    "timestamp": "2025-11-03T20:20:42.449920Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "hill climbing",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-11-03T20:20:48.201629Z",
+    "question_id": "graph-coloring",
+    "question": "Pentru problema de colorare a unui graf (minim de culori), ce metodă e potrivită?",
+    "user_answer": "hill climbing backtracking",
+    "correct_answers": [
+      "backtracking",
+      "backtracking with forward checking",
+      "constraint satisfaction with backtracking"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T20:24:26.134920Z",
+    "question_id": "n-queens",
+    "question": "Pentru problema n-Queens (plasarea a $n$ regine pe o tablă de șah $n \\times n$ astfel încât să nu se atace reciproc), care este cea mai potrivită strategie de rezolvare, dintre cele menţionate la curs?",
+    "user_answer": "backtracking",
+    "correct_answers": [
+      "backtracking",
+      "hill climbing with random restart",
+      "backtracking with constraint propagation",
+      "search (backtracking)"
+    ],
+    "wrong_keywords": [
+      "recursion",
+      "a*",
+      "minimax",
+      "divide and conquer",
+      "recursive"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T20:24:29.641935Z",
+    "question_id": "n-queens",
+    "question": "Pentru problema n-Queens (plasarea a $n$ regine pe o tablă de șah $n \\times n$ astfel încât să nu se atace reciproc), care este cea mai potrivită strategie de rezolvare, dintre cele menţionate la curs?",
+    "user_answer": "backtracking nu",
+    "correct_answers": [
+      "backtracking",
+      "hill climbing with random restart",
+      "backtracking with constraint propagation",
+      "search (backtracking)"
+    ],
+    "wrong_keywords": [
+      "recursion",
+      "a*",
+      "minimax",
+      "divide and conquer",
+      "recursive"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T20:49:12.700933Z",
+    "scenario_id": "graph-color-large-heuristic",
+    "question": "Pentru problema 'colorarea unui graf', pe o un graf foarte mare (ex: orarul unei universități), care este cea mai potrivită strategie pentru a găsi o soluție \"suficient de bună\" cât mai rapid?",
+    "user_answer": "backtracking",
+    "correct_answers": [
+      "greedy",
+      "euristic",
+      "algoritm greedy"
+    ],
+    "wrong_keywords": [
+      "backtracking",
+      "constraint satisfaction",
+      "csp"
+    ],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-11-03T20:49:20.641450Z",
+    "scenario_id": "graph-color-large-heuristic",
+    "question": "Pentru problema 'colorarea unui graf', pe o un graf foarte mare (ex: orarul unei universități), care este cea mai potrivită strategie pentru a găsi o soluție \"suficient de bună\" cât mai rapid?",
+    "user_answer": "greedy",
+    "correct_answers": [
+      "greedy",
+      "euristic",
+      "algoritm greedy"
+    ],
+    "wrong_keywords": [
+      "backtracking",
+      "constraint satisfaction",
+      "csp"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T20:49:22.415940Z",
+    "scenario_id": "graph-color-large-heuristic",
+    "question": "Pentru problema 'colorarea unui graf', pe o un graf foarte mare (ex: orarul unei universități), care este cea mai potrivită strategie pentru a găsi o soluție \"suficient de bună\" cât mai rapid?",
+    "user_answer": "greed",
+    "correct_answers": [
+      "greedy",
+      "euristic",
+      "algoritm greedy"
+    ],
+    "wrong_keywords": [
+      "backtracking",
+      "constraint satisfaction",
+      "csp"
+    ],
+    "score": 90
+  },
+  {
+    "timestamp": "2025-11-03T20:49:27.265898Z",
+    "scenario_id": "graph-color-large-heuristic",
+    "question": "Pentru problema 'colorarea unui graf', pe o un graf foarte mare (ex: orarul unei universități), care este cea mai potrivită strategie pentru a găsi o soluție \"suficient de bună\" cât mai rapid?",
+    "user_answer": "euristic",
+    "correct_answers": [
+      "greedy",
+      "euristic",
+      "algoritm greedy"
+    ],
+    "wrong_keywords": [
+      "backtracking",
+      "constraint satisfaction",
+      "csp"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T20:59:59.046028Z",
+    "scenario_id": "hillclimbing-local-optimum",
+    "question": "Pentru problema 'optimizarea unei funcții euristice', pe o un spațiu al stărilor cu multe \"capcane\" (maxime locale), care este cea mai potrivită strategie ce strategie rapidă riscă să se blocheze într-un \"local optimum\" și să nu găsească soluția globală? [Curs S3, pg. 12]",
+    "user_answer": "backtracking",
+    "correct_answers": [
+      "hillclimbing",
+      "hill climbing"
+    ],
+    "wrong_keywords": [
+      "simulated annealing",
+      "a*",
+      "greedy",
+      "bfs"
+    ],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-11-03T21:00:02.208705Z",
+    "scenario_id": "hillclimbing-local-optimum",
+    "question": "Pentru problema 'optimizarea unei funcții euristice', pe o un spațiu al stărilor cu multe \"capcane\" (maxime locale), care este cea mai potrivită strategie ce strategie rapidă riscă să se blocheze într-un \"local optimum\" și să nu găsească soluția globală? [Curs S3, pg. 12]",
+    "user_answer": "hill",
+    "correct_answers": [
+      "hillclimbing",
+      "hill climbing"
+    ],
+    "wrong_keywords": [
+      "simulated annealing",
+      "a*",
+      "greedy",
+      "bfs"
+    ],
+    "score": 100
+  },
+  {
+    "timestamp": "2025-11-03T21:00:06.615608Z",
+    "scenario_id": "hillclimbing-local-optimum",
+    "question": "Pentru problema 'optimizarea unei funcții euristice', pe o un spațiu al stărilor cu multe \"capcane\" (maxime locale), care este cea mai potrivită strategie ce strategie rapidă riscă să se blocheze într-un \"local optimum\" și să nu găsească soluția globală? [Curs S3, pg. 12]",
+    "user_answer": "hillclibing",
+    "correct_answers": [
+      "hillclimbing",
+      "hill climbing"
+    ],
+    "wrong_keywords": [
+      "simulated annealing",
+      "a*",
+      "greedy",
+      "bfs"
+    ],
+    "score": 95
+  },
+  {
+    "timestamp": "2025-11-03T21:00:10.187109Z",
+    "scenario_id": "hillclimbing-local-optimum",
+    "question": "Pentru problema 'optimizarea unei funcții euristice', pe o un spațiu al stărilor cu multe \"capcane\" (maxime locale), care este cea mai potrivită strategie ce strategie rapidă riscă să se blocheze într-un \"local optimum\" și să nu găsească soluția globală? [Curs S3, pg. 12]",
+    "user_answer": "hillclibing gred",
+    "correct_answers": [
+      "hillclimbing",
+      "hill climbing"
+    ],
+    "wrong_keywords": [
+      "simulated annealing",
+      "a*",
+      "greedy",
+      "bfs"
+    ],
+    "score": 78
+  },
+  {
+    "timestamp": "2025-11-03T21:00:11.887976Z",
+    "scenario_id": "hillclimbing-local-optimum",
+    "question": "Pentru problema 'optimizarea unei funcții euristice', pe o un spațiu al stărilor cu multe \"capcane\" (maxime locale), care este cea mai potrivită strategie ce strategie rapidă riscă să se blocheze într-un \"local optimum\" și să nu găsească soluția globală? [Curs S3, pg. 12]",
+    "user_answer": "hillclibing gredy",
+    "correct_answers": [
+      "hillclimbing",
+      "hill climbing"
+    ],
+    "wrong_keywords": [
+      "simulated annealing",
+      "a*",
+      "greedy",
+      "bfs"
+    ],
+    "score": 75
+  },
+  {
+    "timestamp": "2025-11-03T21:00:14.578240Z",
+    "scenario_id": "hillclimbing-local-optimum",
+    "question": "Pentru problema 'optimizarea unei funcții euristice', pe o un spațiu al stărilor cu multe \"capcane\" (maxime locale), care este cea mai potrivită strategie ce strategie rapidă riscă să se blocheze într-un \"local optimum\" și să nu găsească soluția globală? [Curs S3, pg. 12]",
+    "user_answer": "hillclibing greedy",
+    "correct_answers": [
+      "hillclimbing",
+      "hill climbing"
+    ],
+    "wrong_keywords": [
+      "simulated annealing",
+      "a*",
+      "greedy",
+      "bfs"
+    ],
+    "score": 0
+  }
+]

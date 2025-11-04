@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2025-11-03T21:18:17.110447Z",
+    "scenario_id": "knights-tour-heuristic",
+    "question": "Pentru problema 'Knight's Tour (Turul Calului)', pe o pentru a găsi o soluție *eficient* (a ghida algoritmul Backtracking), care este cea mai potrivită strategie ce euristică faimoasă (o formă de MRV) este folosită pentru a alege următoarea mutare?",
+    "user_answer": "warnsdoff",
+    "correct_answers": [
+      "warnsdorff's heuristic",
+      "euristica warnsdorff",
+      "warnsdorff"
+    ],
+    "wrong_keywords": [
+      "lcv",
+      "min-conflicts",
+      "a*",
+      "greedy"
+    ],
+    "score": 94
+  },
+  {
+    "timestamp": "2025-11-03T21:18:20.852881Z",
+    "scenario_id": "knights-tour-heuristic",
+    "question": "Pentru problema 'Knight's Tour (Turul Calului)', pe o pentru a găsi o soluție *eficient* (a ghida algoritmul Backtracking), care este cea mai potrivită strategie ce euristică faimoasă (o formă de MRV) este folosită pentru a alege următoarea mutare?",
+    "user_answer": "warnsdoff greedy",
+    "correct_answers": [
+      "warnsdorff's heuristic",
+      "euristica warnsdorff",
+      "warnsdorff"
+    ],
+    "wrong_keywords": [
+      "lcv",
+      "min-conflicts",
+      "a*",
+      "greedy"
+    ],
+    "score": 0
+  }
+]
